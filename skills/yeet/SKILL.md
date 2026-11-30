@@ -20,7 +20,7 @@ Use Conventional Commits, `type(scope): summary`, imperative and without a trail
 
 ## Open the draft
 
-Reuse the branch's existing PR and keep its status; otherwise open a draft. The user decides when it is ready unless they ask for a different status. Match the title to the main commit subject. Keep the body short and current: the problem, the resulting behavior, and material testing limits, without checklists or boilerplate.
+Reuse the branch's existing PR and keep its status; when the new commits change what it does, rewrite its title and body to match. Otherwise open a draft. The user decides when it is ready unless they ask for a different status. Match the title to the main commit subject. Keep the body short and current: the problem, the resulting behavior, and material testing limits, without checklists or boilerplate.
 
 Send the user the link and check status.
 

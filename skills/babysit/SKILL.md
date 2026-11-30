@@ -31,6 +31,8 @@ Only message the user when you changed something, need a decision, or are blocke
 
 Use Conventional Commits, `type(scope): summary`, imperative and without a trailing period. Follow the subject with Linux-style trailers only, adding `Assisted-by: Vendor:model` for models known to have contributed. Preserve authorship and existing trailers when amending.
 
+When a pushed change alters what the PR does, such as a scope change, a different approach, or folding in another PR, update the title and body in the same step so they describe the PR as it is now.
+
 ## Keep the branch up to date
 
 Check mergeability on every wake. When the PR has merge conflicts with its base or falls behind a required up-to-date base, rebase onto the latest base without waiting, whether the PR is a draft, ready, or approved. Resolve conflicts preserving both sides' intent, rerun affected checks, and push with `--force-with-lease`. Ask first only when you are genuinely unsure how to resolve a conflict.
