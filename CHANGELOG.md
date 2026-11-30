@@ -1,5 +1,17 @@
 # rStack
 
+## 0.4.0
+
+### Minor Changes
+
+- c662bab: yeet now opens work that builds on another open PR, or splits into several PRs, as a stack with gh-stack instead of separate PRs off the default branch.
+
+### Patch Changes
+
+- c2ae0b9: babysit now replies on and resolves review threads it fixed, and closes wrong or pre-existing findings with a one-line reason instead of leaving them open.
+- 0cd5616: babysit now retargets and rebases a stacked PR as soon as the PR below it merges, so no PR merges into another PR's branch. It uses gh-stack when installed.
+- 2f041ff: babysit and yeet now update the PR title and body when a pushed change alters what the PR does, so the description matches the current diff.
+
 ## 0.3.0
 
 ### Minor Changes
