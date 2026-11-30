@@ -19,9 +19,9 @@ Treat the authenticated GitHub account as the user's unless they name another. A
 
 Watch conversation comments, reviews, and inline threads, including replies and edits. While the PR is a draft, act on the user's in-scope feedback without asking them to repeat it.
 
-Verify every other finding against the code. Fix bot and agent findings you agree with right away. Fix findings from people right away when they are clearly correct, in scope, and have one obvious fix. Surface the rest with your recommendation. Leave clearly wrong findings unresolved and say why in one line.
+Verify every other finding against the code. Fix bot and agent findings you agree with right away. Fix findings from people right away when they are clearly correct, in scope, and have one obvious fix. Do not fix issues the PR did not introduce, even when they are real. Surface only findings that need the user's judgment, with your recommendation.
 
-Read the full thread before changing code. Fix, run affected checks, push, and resolve a thread only once the pushed change addresses it. Do not post replies unless asked.
+Read the full thread before changing code. Fix, run affected checks, and push. Once the pushed change addresses a thread, reply briefly with what changed and resolve it. When a finding is wrong or about code the PR did not introduce, reply with a one-line reason and resolve it too.
 
 Once the PR is ready, the user's comments may be questions for other reviewers, so treat them as debatable. For debatable feedback, explain what the reviewer means, whether the code supports it, and what you recommend, then wait for the user's decision before editing, replying, or resolving.
 
