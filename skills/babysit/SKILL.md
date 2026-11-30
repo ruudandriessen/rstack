@@ -2,7 +2,7 @@
 name: babysit
 description: Watch a pull request until it merges or closes. Keep CI green and the branch up to date with its base, fix agreed review findings, and surface only feedback that needs the user's judgment. Use when the user says "babysit" or another skill, such as yeet, hands off a PR to watch.
 license: MIT
-compatibility: "Requires Git, an authenticated GitHub CLI, and repository push access."
+compatibility: "Requires Git, an authenticated GitHub CLI, and repository push access. Uses the gh-stack skill for stacked PRs when installed."
 ---
 
 # Babysit
@@ -36,6 +36,8 @@ When a pushed change alters what the PR does, such as a scope change, a differen
 ## Keep the branch up to date
 
 Check mergeability on every wake. When the PR has merge conflicts with its base or falls behind a required up-to-date base, rebase onto the latest base without waiting, whether the PR is a draft, ready, or approved. Resolve conflicts preserving both sides' intent, rerun affected checks, and push with `--force-with-lease`. Ask first only when you are genuinely unsure how to resolve a conflict.
+
+When the PR is part of a stack, follow the gh-stack skill. After a PR below it merges, retarget this PR to the new base and rebase onto it before anything else merges; `gh stack sync` does both. Without gh-stack, retarget with `gh pr edit --base` and rebase with `git rebase --onto`. A PR must never merge into another PR's branch. If the PR's base is another open PR's branch but the two are not a stack, set them up as one or retarget the PR before either merges, and tell the user.
 
 ## Keep CI green
 
