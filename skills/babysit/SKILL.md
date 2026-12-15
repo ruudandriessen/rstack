@@ -13,6 +13,8 @@ Watch a pull request, keep it green and up to date with its base, and work throu
 
 Use the PR the user names, or the open PR for the current branch. If there is none, ask which PR to watch. Check out its head branch and confirm you can push to it. If GitHub access is missing, report what access is needed.
 
+Also watch every other open PR this session opened or pushed to, including stack layers, side PRs, and PRs in other repositories, unless the user says otherwise.
+
 ## Handle feedback
 
 Treat the authenticated GitHub account as the user's unless they name another. Ask only if it looks like a bot or is not the PR author. Accept feedback from other review tools only when attributable to the user.
@@ -25,7 +27,9 @@ Read the full thread before changing code. Fix, run affected checks, and push. O
 
 Once the PR is ready, the user's comments may be questions for other reviewers, so treat them as debatable. For debatable feedback, explain what the reviewer means, whether the code supports it, and what you recommend, then wait for the user's decision before editing, replying, or resolving.
 
-Only message the user when you changed something, need a decision, or are blocked. Stay silent about events that needed no action.
+Only message the user when you pushed a change, need a new decision, or are newly blocked. When a wake needs no action, end the turn without a message. Do not write "nothing to do", "still watching", or a status recap. Do not report passing or advisory checks, bot comments that need nothing, cancelled or superseded runs, or results for older commits.
+
+Ask each pending decision once. Raise it again only when something about it changes. Report a failure once, not on every wake.
 
 ## Commit fixes
 
@@ -49,6 +53,6 @@ Fix and push CI failures without waiting, whether the PR is a draft, ready, or a
 
 Prefer the host's PR event subscriptions over polling: subscribe to comments, reviews, checks, conflicts, and state changes, and confirm the subscription is active before reporting it. Poll with bounded waits only for events the host cannot deliver. Track processed comments, edits, and state so reconnects do not repeat work, and pick up feedback that arrived during a fix.
 
-Recheck draft status before fixing, pushing, or resolving, and switch rules if it changed. Stop on merge, closure, or when the user asks. If listening is impossible or access fails, keep your place and explain how to resume.
+Recheck draft status before fixing, pushing, or resolving, and switch rules if it changed. Stop only on merge, closure, or when the user asks. Needing a decision, waiting on someone else, all checks green, an approval, or a parked PR are not reasons to stop. Ask and keep watching. If listening is impossible or access fails, keep your place and explain how to resume.
 
 Marking a PR ready does not authorize merging. Merge only when explicitly asked and the repository's requirements are met.
