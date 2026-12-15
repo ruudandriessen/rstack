@@ -1,7 +1,6 @@
 ---
 name: no-comments
-description: Remove redundant comments within the requested scope while preserving useful constraints and working code.
-disable-model-invocation: true
+description: Remove redundant comments within the requested scope while preserving useful constraints and working code. Use when the user asks to remove comments or another skill, such as yeet, cleans up a change before committing.
 license: MIT
 compatibility: "Requires repository access and its validation tools."
 ---

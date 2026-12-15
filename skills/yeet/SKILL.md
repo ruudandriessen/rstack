@@ -12,7 +12,7 @@ Push the current work, open a draft PR, and hand it to the babysit skill.
 
 ## Prepare the change
 
-Inspect the branch, base, diff, and worktree. Commit only work in scope, preserve unrelated changes, and use a feature branch when needed. Never force-push a shared default branch. Before committing, follow the no-comments skill on the change in scope; if it is not installed, skip this step. Run appropriate checks and fix failures the change introduced. If GitHub access is missing, finish locally and report what access is needed.
+Inspect the branch, base, diff, and worktree. Commit only work in scope, preserve unrelated changes, and use a feature branch when needed. Never force-push a shared default branch. Before committing, follow the no-comments skill on the change in scope. If it cannot be loaded, continue and say so in your report. Run appropriate checks and fix failures the change introduced. If GitHub access is missing, finish locally and report what access is needed.
 
 When the work builds on another open PR or splits into more than one PR, open it as a stack with the gh-stack skill instead of separate PRs off the default branch. If gh-stack is not installed, base each PR on the branch below it and tell the user the stack is not linked on GitHub.
 
