@@ -1,5 +1,12 @@
 # rStack
 
+## 0.4.1
+
+### Patch Changes
+
+- bb098cb: babysit no longer posts messages when a wake needs no action, asks each pending decision and reports each failure once, keeps watching while it waits on a decision or someone else, and also watches the other PRs the session opened.
+- 9b03c8f: yeet now runs no-comments before committing instead of skipping it. no-comments can be loaded by the agent, and yeet reports when it cannot load the skill.
+
 ## 0.4.0
 
 ### Minor Changes
