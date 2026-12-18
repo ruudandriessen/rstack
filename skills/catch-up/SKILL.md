@@ -38,7 +38,7 @@ For a catch-up across all threads, put one row per thread, sorted so the threads
 Without waiting for the user:
 
 - Resume a thread whose last run failed or stopped, from where it stopped.
-- For each Continue PR, follow the babysit skill. If babysit is not installed, rebase onto the base, fix failing checks, and push with `--force-with-lease`, then say the PR is not being watched.
+- For each Continue PR, follow the babysit skill. If it is not installed, tell the user the PR is not being watched and to install babysit from `ruudandriessen/rstack`.
 - For Rework, stop before pushing and wait for the user's decision.
 
 After the user approves a Drop, close our PRs and the issues we opened with a one-line reason. If a teammate's open PR replaces ours, leave the shared issue open, and comment on their PR with a link to ours.
