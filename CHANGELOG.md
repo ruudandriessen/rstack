@@ -1,5 +1,11 @@
 # rStack
 
+## 0.5.0
+
+### Minor Changes
+
+- ce4862a: Add the catch-up skill. It checks old threads against live GitHub state, reports only what is left, proposes dropping obsolete work, resumes the rest, and cleans up and settles finished threads.
+
 ## 0.4.1
 
 ### Patch Changes
