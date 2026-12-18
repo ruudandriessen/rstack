@@ -1,6 +1,6 @@
 # Third-party notices
 
-Some skills adapt material from [pstack](https://github.com/cursor/plugins/tree/main/pstack) by [Lauren Tan](https://github.com/poteto). The council skill adapts material from [tstack](https://github.com/t3dotgg/tstack) by [Theo Browne](https://github.com/t3dotgg).
+Some skills adapt material from [pstack](https://github.com/cursor/plugins/tree/main/pstack) by [Lauren Tan](https://github.com/poteto). The council and catch-up skills adapt material from [tstack](https://github.com/t3dotgg/tstack) by [Theo Browne](https://github.com/t3dotgg).
 
 The upstream licenses are reproduced below. They apply to the upstream material retained in this repository. Changes made for rStack use the [repository license](LICENSE).
 
