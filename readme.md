@@ -15,6 +15,7 @@ The agent opens a draft PR, listens for your comments, checks its fixes, and res
 | Skill | What it does |
 | --- | --- |
 | [council](skills/council/SKILL.md) | Get review from Claude Opus, GPT Sol, and Grok, and loop until they agree. |
+| [catch-up](skills/catch-up/SKILL.md) | Catch up on old threads from live state: what's left, what to drop, and what to resume. Uses babysit. |
 | [babysit](skills/babysit/SKILL.md) | Watch a PR: keep CI green, fix clear review findings, and surface debatable ones. |
 | [unslop](skills/unslop/SKILL.md) | Cut filler and template language from prose. |
 | [no-comments](skills/no-comments/SKILL.md) | Remove redundant comments and flag unclear code. |
